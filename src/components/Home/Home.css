@@ -1,0 +1,9 @@
+.header{
+    color:white;
+    background-image: linear-gradient(25deg, #401667, #46498b, #3f78b0, #0ea8d6);
+    height: 600px;
+}
+
+.margin{
+    margin-left: 50px;
+}

@@ -1,0 +1,14 @@
+img{
+    width: 250px;
+    height: 125px;
+    margin-bottom: 20px;
+}
+.course{
+    margin: 20px;
+    border: 1px solid gray;
+    border-radius: 7px;
+    box-shadow: 5px 5px 15px gray;
+    width: 300px;
+    height: 430pxpx;
+    padding: 30px;
+}

@@ -1,0 +1,11 @@
+.headings{
+    font-family: cursive;
+}
+.about-section{
+    width: 50%;
+    justify-content: center;
+}
+.about-section img{
+    width: 300px;
+    height: fit-content;
+}

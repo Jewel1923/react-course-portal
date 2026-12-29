@@ -1,0 +1,74 @@
+[
+    {
+        "key": 1,
+        "name": "English Spoken",
+        "fee": 12000,
+        "duration": "6 months",
+        "rating": 4.9,
+        "img": "https://img-c.udemycdn.com/course/240x135/1314752_05c7_4.jpg"
+    },
+    {
+        "key": 2,
+        "name": "Learn German Language",
+        "fee": 15000,
+        "duration": "12 months",
+        "rating": 4.5,
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqU4drCgaUDg-5uIhjsDw9kWjkNTzK2GtKCQ&usqp=CAU"
+    },
+    {
+        "key": 3,
+        "name": "Japanese Language",
+        "fee": 12000,
+        "duration": "8 months",
+        "rating": 4.8,
+        "img": "https://www.jfny.org/karashi/wp-content/uploads/JF-Language-Course.jpg"
+    },
+    {
+        "key": 4,
+        "name": "Learn French with Ayaz",
+        "fee": 8000,
+        "duration": "6 months",
+        "rating": 4.9,
+        "img": "https://yt3.ggpht.com/ytc/AKedOLSGoAjaBoFLNuS0G825P7aVyzeWKbLThUF0kULW=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+        "key": 5,
+        "name": "English Grammar Course",
+        "fee": 4499,
+        "duration": "3 months",
+        "rating": 4.9,
+        "img": "https://www.learngrammar.net/public/images/learn-english-grammar.jpg"
+    },
+    {
+        "key": 6,
+        "name": "Italian Language Learning Course",
+        "fee": 8999,
+        "duration": "6 months",
+        "rating": 4.3,
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ233xEqUyrRT0mHdWYzEuMQZIq6DrQWtoc9Q&usqp=CAU"
+    },
+    {
+        "key": 7,
+        "name": "Korean Language Spoken Course",
+        "fee": 10999,
+        "duration": "6 months",
+        "rating": 4.7,
+        "img": "https://www.90daykorean.com/wp-content/uploads/2014/12/Learn-Korean-Easy-Ways-to-Get-Started-1-min.png"
+    },
+    {
+        "key": 8,
+        "name": "Arabic Language Learning Course",
+        "fee": 12000,
+        "duration": "6 months",
+        "rating": 4.4,
+        "img": "https://i2.wp.com/madrasatelquran.com/wp-content/uploads/2019/03/Learn-Arabic-Language-Madrasat-El-Quran.jpg?fit=990%2C600&ssl=1"
+    },
+    {
+        "key": 9,
+        "name": "Chinese Learning Course",
+        "fee": 15000,
+        "duration": "15 months",
+        "rating": 4.5,
+        "img": "https://images.squarespace-cdn.com/content/v1/5a9850b95417fc1f5c48bde0/1520368206062-LW85EG4YXQ4SWGS684E8/learn+chiense.png?format=2500w"
+    }
+]

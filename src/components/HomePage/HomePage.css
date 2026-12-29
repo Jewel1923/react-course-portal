@@ -1,0 +1,26 @@
+.course{
+    margin: 20px;
+    border: 1px solid gray;
+    border-radius: 7px;
+    box-shadow: 5px 5px 15px gray;
+    width: 300px;
+    height: 430pxpx;
+    padding: 30px;
+
+}
+.courses{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    
+}
+.container{
+    margin-top: 100px;
+    margin-bottom: 150px;
+}
+.reasons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: start;
+}
